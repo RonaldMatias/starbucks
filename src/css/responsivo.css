@@ -1,0 +1,75 @@
+@media (min-width: 769px) {
+    header{
+        .navbar{
+            .btn-mobile{
+                display: none;
+            }
+            ul{
+                display: flex;
+                flex-direction: row;
+                position: static;
+                width: auto;
+                gap: 1rem;
+                padding: 0;
+            }
+            .btn-default{
+                display: block;
+            }
+        }
+    }
+}
+@media (min-width: 768px){
+    #container{
+        background-image: url('../img/background-desktop.png');
+        background-position: start;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    #trendings{
+        .trending-cards{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+    }
+    #products{
+        min-height: 100vh;
+        gap:8px;
+
+        .products-cards{
+            margin-top: 40px;
+            flex-direction: row;     
+            justify-content: center;
+			flex-wrap:wrap;
+            gap: 24px;
+
+            .product-card{
+                img{
+                    width: 250px;
+                }
+            }
+        }
+    }
+}
+@media (min-width: 1200px){
+    #about{
+        margin: 4%;
+        justify-content: center;
+
+        .about-content{
+            flex-direction: row;
+            align-items: center;
+            gap: 48px;
+        }
+    }
+    .about-image{
+        order: 1;
+    }
+    .about-info:first-child{
+        order: 2;
+    }
+    .about-info:last-child{
+        order: 3;
+    }
+}
